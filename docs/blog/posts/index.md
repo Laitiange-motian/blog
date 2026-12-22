@@ -67,5 +67,5 @@ Laitiange_motian 在这里发表自己的想法，折腾，以及生活中的一
 
 ## Others
 
-创站协助者：[linserin]('https://linserin.work')
+创站协助者：[linserin](https://linserin.work)
 
